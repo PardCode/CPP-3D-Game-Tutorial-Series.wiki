@@ -2,7 +2,7 @@
 # Table of Contents
 * [Introduction](#introduction)
 * [FAQ](#faq)
-  * [How to solve the error: a value of type "const char*" cannot be assigned to an entity of type "LPCWSTR"](#how-to-solve-the-error-a-value-of-type-const-char-cannot-be-assigned-to-an-entity-of-type-lpcwstr")
+  * [How to solve the error: a value of type "const char*" cannot be assigned to an entity of type "LPCWSTR"](#how-to-solve-the-error-a-value-of-type-const-char-cannot-be-assigned-to-an-entity-of-type-lpcwstr)
 
 # Introduction
 In this document you can find the questions made frequently in the #questions and #ideas-and-suggestions Discord Channels of C++ 3D Game Tutorial Series
