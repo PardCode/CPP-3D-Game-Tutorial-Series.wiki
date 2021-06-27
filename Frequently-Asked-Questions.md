@@ -5,7 +5,7 @@
   * [How to solve the error: a value of type "const char*" cannot be assigned to an entity of type "LPCWSTR"](#how-to-solve-the-error-a-value-of-type-const-char-cannot-be-assigned-to-an-entity-of-type-lpcwstr)
 
 # Introduction
-In this document you can find the questions made frequently in the #questions and #ideas-and-suggestions Discord Channels of C++ 3D Game Tutorial Series
+In this document you can find the questions made frequently in the comments section of the various Youtube Video Tutorials and in the #questions and #ideas-and-suggestions Discord Channels of C++ 3D Game Tutorial Series
 # FAQ
 ## How to solve the error: a value of type "const char*" cannot be assigned to an entity of type "LPCWSTR"?</br>
 To solve this kind of error you've to put L in front of "My Window Class", so wc.lpszClassName = L"My Window Class";</br>
