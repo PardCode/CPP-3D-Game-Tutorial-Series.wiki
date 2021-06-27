@@ -14,5 +14,5 @@ you have to append L at the begin of the string.</br>
 This because probably UNICODE character set is settled  in the project properties.</br>
 If you want to set your favourite character set, in Visual Studio go to Project, Properties,</br>
 and in Common Properties/General under the tab Project Defaults there is a property called Character Set,</br>
-`here you can choose your favourite one.</br>`
-`However UNICODE character set is recommended.</br>`
+here you can choose your favourite one.</br>
+However UNICODE character set is recommended.</br>
