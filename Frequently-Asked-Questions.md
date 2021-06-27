@@ -8,7 +8,7 @@
 In this document you can find the questions made frequently in the comments section of the various Youtube Video Tutorials and in the #questions and #ideas-and-suggestions Discord Channels of C++ 3D Game Tutorial Series
 # FAQ
 ## How to solve the error: a value of type "const char*" cannot be assigned to an entity of type "LPCWSTR"?</br>
-To solve this kind of error you've to put L in front of your srings, like "My Window Class" --> L"My Window Class" </br>
+To solve this kind of error you've to put L in front of your strings, like "My Window Class" --> L"My Window Class". </br>
 LPCWSTR is the same of wchar_t*, that is a pointer to a string of UNICODE characters, and so, to use UNICODE strings, </br>
 you have to append L at the begin of the string.</br>
 This because probably UNICODE character set is settled  in the project properties.</br>
